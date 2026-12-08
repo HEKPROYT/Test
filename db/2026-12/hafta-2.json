@@ -1,5 +1,21 @@
 [
   {
+    "id": "post_1796754870259",
+    "type": "text",
+    "title": "Duyuru",
+    "category": "Genel",
+    "desc": "Srlm",
+    "rawUrl": "",
+    "relUrl": "",
+    "fileName": "",
+    "monthKey": "2026-12",
+    "monthLabel": "Aralık 2026",
+    "weekKey": "hafta-2",
+    "weekLabel": "2. Hafta",
+    "createdAt": "2026-12-08T18:34:30.259Z",
+    "dateStr": "8 Aralık 2026"
+  },
+  {
     "id": "post_1796754774952",
     "type": "image",
     "title": "Test",
