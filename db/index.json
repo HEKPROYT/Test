@@ -1,4 +1,10 @@
 {
-  "updatedAt": "2026-12-08T18:32:03.608Z",
-  "months": []
+  "updatedAt": "2026-12-08T18:32:58.714Z",
+  "months": [
+    {
+      "key": "2026-12",
+      "label": "Aralık 2026",
+      "path": "db/2026-12/index.json"
+    }
+  ]
 }
